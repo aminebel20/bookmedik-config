@@ -7,7 +7,7 @@ class Database {
 	}
 
 	function connect(){
-		$con = new mysqli("localhost", "user", "pass", "db");
+		$con = new mysqli("localhost", "admin", "admin", "bookmedik");
 		$con->query("set sql_mode=''");
 		return $con;
 	}
